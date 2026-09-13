@@ -7,7 +7,6 @@ date: 2014-08-15
 tags:
   - fine art
   - post
-  - featured
 ---
 <figure class="stamp">
   {% image "./fg_thumb3.png", "A sun and ground symbol bordered by a negative and positive number one" %}
