@@ -418,7 +418,7 @@
     "author": "M. L. Wang",
     "type": "book",
     "tags": ["fantasy", "fiction"],
-    "status": "currently-reading",
+    "status": "read",
     "description": "Loaned to me by my neighbor. The magic system is interesting and complex in a way that makes it fun to learn about as you read."
   },
   {
@@ -430,7 +430,7 @@
     "author": "James Islington",
     "type": "book",
     "tags": ["fantasy", "fiction"],
-    "status": "want-to-read",
+    "status": "currently-reading",
     "description": "Loaned to me by my neighbor."
   },
   {
@@ -528,5 +528,17 @@
     "tags": ["fiction", "literature"],
     "status": "currently-reading",
     "description": "About 4 hours 27 minutes at 1.5× (6 hours 40 minutes full length)."
+  },
+  {
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81ZXzh4iK1L._SY522_.jpg",
+    "coverAlt": "Cover of The Art of Figting with large paint splatters",
+    "link": "https://openlibrary.org/works/OL19745234W",
+    "title": "The Art of Fighting",
+    "subTitle": "The Transformative Power of Conflict",
+    "author": "Priya Parker",
+    "type": "book",
+    "tags": ["business", "group-help"],
+    "status": "currently-reading",
+    "description": ""
   }
 ]
