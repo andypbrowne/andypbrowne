@@ -540,5 +540,17 @@
     "tags": ["business", "group-help"],
     "status": "currently-reading",
     "description": "Got to go to the launch event and got my copy signed for a friend."
+  },
+  {
+    "cover": "https://covers.openlibrary.org/b/isbn/9781982150921-L.jpg",
+    "coverAlt": "Cover of Tender Is the Flesh with a close crop of a mouth on a pale flesh-colored background",
+    "link": "https://bookshop.org/p/books/tender-is-the-flesh-agustina-bazterrica/83255142ab64e092",
+    "title": "Tender Is the Flesh",
+    "subTitle": "",
+    "author": "Agustina Bazterrica",
+    "type": "book",
+    "tags": ["fiction", "literature"],
+    "status": "want-to-read",
+    "description": ""
   }
 ]
