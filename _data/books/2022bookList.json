@@ -97,5 +97,18 @@
         "tags": ["typography", "design"],
         "status": "read",
         "description": ""
+      },
+      {
+        "cover": "../assets/images/cover-christina_kelly_office_plants.jpg",
+        "coverAlt": "Kraft paper cover with a red Hello my name is sticker stamped A Field Guide to Office Plants",
+        "graphic": "/assets/images/field-guide-to-office-plants-detail.jpg",
+        "graphicAlt": "A detail page of the boook with illustraitons of plans in the office environment",
+        "link": "https://discobikini.com/a-field-guide-book/",
+        "title": "A Field Guide to Office Plants",
+        "subTitle": "",
+        "author": "Christina Kelly",
+        "tags": ["art"],
+        "status": "read",
+        "description": "Probably the only book that connects the banality of office work to the exploitation of the Congo via popular office plant."
       }
 ]

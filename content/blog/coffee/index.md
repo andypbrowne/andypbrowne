@@ -157,6 +157,19 @@ resources:
     link: https://acecoffeeoutpost.com/collections/coffees/products/breakfast-blend
     image: ./ace.jpg
     alt: Kraft paper bag with bold Ace Coffee lettering
+  - brand: Variety
+    name: Perla de Inzá
+    origin:
+      - Colombia
+    process: Washed
+    roast:
+    flavors:
+      - Stone fruit
+      - Baker's Chocolate
+      - Sugarcane
+    link: https://varietycoffeeroasters.com/products/perla-de-inza-organic?variant=42959295676566
+    image: ./variety-perla-de-inza.jpg
+    alt: Bag of Variety Coffee Perla de Inzá Organic
 ---
 
 <div class="grid"> {% for resource in resources %}

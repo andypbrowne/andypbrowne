@@ -552,5 +552,29 @@
     "tags": ["fiction", "literature"],
     "status": "want-to-read",
     "description": ""
+  },
+  {
+    "cover": "/assets/images/cover-floaissance.jpg",
+    "coverAlt": "Handwritten lines on a white page: contemporary to Floraissance, artist to art-gardener, museum to vivarium",
+    "link": "https://floraissance.org/",
+    "title": "Floraissance",
+    "subTitle": "",
+    "author": "",
+    "type": "book",
+    "tags": ["art"],
+    "status": "read",
+    "description": ""
+  },
+  {
+    "cover": "/assets/images/cover-imagine-5.jpg",
+    "coverAlt": "Cover of Imagine5 Volume 5: a close portrait of Zach Galifianakis holding a black chicken, with the line A rebel with roots",
+    "link": "https://imagine5.com/product/volume-5/",
+    "title": "Imagine5",
+    "subTitle": "Volume 5",
+    "author": "",
+    "type": "magazine",
+    "tags": ["nature"],
+    "status": "read",
+    "description": ""
   }
 ]

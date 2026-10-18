@@ -36,7 +36,7 @@
       "type": {
         "type": "string",
         "description": "Media type (book, audio, etc.)",
-        "enum": ["", "book", "audio", "ebook", "zine"]
+        "enum": ["", "book", "audio", "ebook", "zine", "magazine"]
       },
       "tags": {
         "type": "array",
@@ -69,6 +69,7 @@
             "philosophy",
             "science",
             "art",
+            "nature",
             "cooking",
             "travel"
           ]
