@@ -152,6 +152,22 @@ module.exports = function(eleventyConfig) {
 		}
 	});
 
+	// CTA label from a link’s host: known stores get friendly names, else “Visit {domain}”.
+	eleventyConfig.addFilter("linkCta", (url) => {
+		try {
+			const host = new URL(url).hostname.replace(/^www\./, "");
+			const known = {
+				"store.steampowered.com": "Find on Steam",
+				"steampowered.com": "Find on Steam",
+				"apps.apple.com": "Find on the App Store",
+				"itunes.apple.com": "Find on the App Store",
+			};
+			return known[host] || `Visit ${host}`;
+		} catch (e) {
+			return "Visit site";
+		}
+	});
+
 	// Get related posts based on shared tags
 	eleventyConfig.addFilter("getRelatedPosts", function(collection, currentUrl, currentTags, limit = 3) {
 		// Filter out the current post and posts without tags
