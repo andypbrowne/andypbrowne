@@ -161,6 +161,8 @@ module.exports = function(eleventyConfig) {
 				"steampowered.com": "Find on Steam",
 				"apps.apple.com": "Find on the App Store",
 				"itunes.apple.com": "Find on the App Store",
+				"boardgamegeek.com": "Find on BoardGameGeek",
+				"barnesandnoble.com": "Find at Barnes & Noble",
 			};
 			return known[host] || `Visit ${host}`;
 		} catch (e) {

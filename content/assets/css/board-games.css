@@ -1,0 +1,59 @@
+@import url("/assets/css/podcasts-2.css");
+
+.board-games-page {
+    margin-block: 2.5rem;
+}
+
+.board-games-page .podcast-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media screen and (min-width: 720px) {
+    .board-games-page .podcast-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (min-width: 1400px) {
+    .board-games-page .podcast-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Box art like bookshelf covers: show the whole box, don’t crop to a screenshot ratio. */
+.board-games-page .podcast-tile-trigger img,
+.board-games-page .podcast-panel-media {
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    /* background: color-mix(in srgb, var(--color-midnight-20, #e8e8e8) 55%, transparent); */
+}
+
+.board-games-page .podcast-panel-media {
+    max-width: 22rem;
+}
+
+.board-games-page .podcast-panel-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.game-facts {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0 0 1rem;
+}
+
+.game-facts div {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    gap: 0.5rem;
+}
+
+.game-facts dt {
+    font-weight: 650;
+}
+
+.game-facts dd {
+    margin: 0;
+}
