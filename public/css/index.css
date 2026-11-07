@@ -500,8 +500,9 @@ a[href]:active {
 	color: var(--text-color-link-active);
 }
 
-/* Pill action links — same tokens as .filtering label; overrides global link colors */
-a.action-pill {
+/* Pill actions — same tokens as .filtering label; overrides global link colors */
+a.action-pill,
+.action-pill {
 	display: inline-flex;
 	align-items: center;
 	gap: 0.45rem;
@@ -517,6 +518,7 @@ a.action-pill {
 	color: var(--color-midnight-20);
 	border: 1px solid var(--color-midnight-60);
 	transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+	cursor: pointer;
 }
 
 a.action-pill:link,
@@ -527,14 +529,30 @@ a.action-pill:active {
 }
 
 a.action-pill:hover,
-a.action-pill:active {
+a.action-pill:active,
+.action-pill:hover,
+.action-pill:active {
 	background: var(--color-midnight-60);
 	border-color: var(--color-midnight-60);
 }
 
-a.action-pill:focus-visible {
+a.action-pill:focus-visible,
+.action-pill:focus-visible {
 	outline: 2px solid var(--color-midnight-60);
 	outline-offset: 3px;
+}
+
+.action-pill--secondary {
+	background: transparent;
+	color: var(--color-midnight-80, var(--text-color));
+	border-color: var(--color-midnight-40, #ccc);
+}
+
+.action-pill--secondary:hover,
+.action-pill--secondary:active {
+	background: var(--color-midnight-20, #f0f0f0);
+	color: var(--color-midnight-80, var(--text-color));
+	border-color: var(--color-midnight-60);
 }
 
 .action-pill svg {
@@ -1619,6 +1637,32 @@ h2 + .header-anchor {
 }
 
 /* recipe styles that are very specific to recipes*/
+
+.ingredient-scale-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin: 0 0 1rem;
+}
+
+.ingredient-scale .ingredients-list--half {
+	display: none;
+}
+
+.ingredient-scale:has(.ingredient-scale-input[value="half"]:checked) .ingredients-list--full {
+	display: none;
+}
+
+.ingredient-scale:has(.ingredient-scale-input[value="half"]:checked) .ingredients-list--half {
+	display: block;
+}
+
+.ingredient-scale:has(.ingredient-scale-input[value="full"]:checked) label[for*="ingredient-scale-full"],
+.ingredient-scale:has(.ingredient-scale-input[value="half"]:checked) label[for*="ingredient-scale-half"] {
+	background: var(--color-midnight-80);
+	color: var(--color-midnight-20);
+	border-color: var(--color-midnight-60);
+}
 
 ul.ingredients-list {
 	list-style-type: none;

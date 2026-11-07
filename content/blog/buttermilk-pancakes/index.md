@@ -19,6 +19,17 @@ ingredients:
   - 3 tbsp unsalted butter, melted
   - vegetable, canola, or coconut oil for the pan
   - maple syrup, for serving
+ingredientsHalf:
+  - 1 cup all-purpose flour
+  - 1½ tbsp sugar
+  - ¾ tsp baking powder
+  - ¾ tsp baking soda
+  - ⅝ tsp kosher salt
+  - 1¼ cups buttermilk
+  - 1 large egg
+  - 1½ tbsp unsalted butter, melted
+  - vegetable, canola, or coconut oil for the pan
+  - maple syrup, for serving
 ---
 
 {% include "_includes/components/ingredient-list.njk" %}
