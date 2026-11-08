@@ -1638,11 +1638,24 @@ h2 + .header-anchor {
 
 /* recipe styles that are very specific to recipes*/
 
+.ingredient-panel-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+	margin-block-end: 1rem;
+}
+
+.ingredient-panel-header h2 {
+	margin: 0;
+}
+
 .ingredient-scale-controls {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 0.4rem;
-	margin: 0 0 1rem;
+	margin: 0;
 }
 
 .ingredient-scale .ingredients-list--half {

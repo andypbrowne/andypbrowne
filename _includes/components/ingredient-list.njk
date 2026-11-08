@@ -1,46 +1,33 @@
 {%- set scaleId = page.fileSlug or "recipe" -%}
 <aside class="ingredient-panel">
-
-## Ingredients
-
 {%- if ingredientsHalf and ingredientsHalf.length %}
 <div class="ingredient-scale">
-	<input
-		class="vh ingredient-scale-input"
-		type="radio"
-		name="ingredient-scale-{{ scaleId }}"
-		id="ingredient-scale-full-{{ scaleId }}"
-		value="full"
-		checked
-	>
-	<input
-		class="vh ingredient-scale-input"
-		type="radio"
-		name="ingredient-scale-{{ scaleId }}"
-		id="ingredient-scale-half-{{ scaleId }}"
-		value="half"
-	>
-	<div class="ingredient-scale-controls" role="group" aria-label="Recipe size">
-		<label class="action-pill action-pill--secondary" for="ingredient-scale-full-{{ scaleId }}">Full recipe</label>
-		<label class="action-pill action-pill--secondary" for="ingredient-scale-half-{{ scaleId }}">Half recipe</label>
-	</div>
-	<ul class="ingredients-list ingredients-list--full">
-		{% for ingredient in ingredients %}
-			<li><input type="checkbox"> {{ ingredient }}</li>
-		{% endfor %}
-	</ul>
-	<ul class="ingredients-list ingredients-list--half">
-		{% for ingredient in ingredientsHalf %}
-			<li><input type="checkbox"> {{ ingredient }}</li>
-		{% endfor %}
-	</ul>
+<input class="vh ingredient-scale-input" type="radio" name="ingredient-scale-{{ scaleId }}" id="ingredient-scale-full-{{ scaleId }}" value="full" checked>
+<input class="vh ingredient-scale-input" type="radio" name="ingredient-scale-{{ scaleId }}" id="ingredient-scale-half-{{ scaleId }}" value="half">
+<div class="ingredient-panel-header">
+<h2 id="ingredients">Ingredients</h2>
+<div class="ingredient-scale-controls" role="group" aria-label="Recipe size">
+<label class="action-pill action-pill--secondary" for="ingredient-scale-full-{{ scaleId }}">Full recipe</label>
+<label class="action-pill action-pill--secondary" for="ingredient-scale-half-{{ scaleId }}">Half recipe</label>
+</div>
+</div>
+<ul class="ingredients-list ingredients-list--full">
+{%- for ingredient in ingredients %}
+<li><input type="checkbox"> {{ ingredient }}</li>
+{%- endfor %}
+</ul>
+<ul class="ingredients-list ingredients-list--half">
+{%- for ingredient in ingredientsHalf %}
+<li><input type="checkbox"> {{ ingredient }}</li>
+{%- endfor %}
+</ul>
 </div>
 {%- else %}
+<h2 id="ingredients">Ingredients</h2>
 <ul class="ingredients-list">
-	{% for ingredient in ingredients %}
-		<li><input type="checkbox"> {{ ingredient }}</li>
-	{% endfor %}
+{%- for ingredient in ingredients %}
+<li><input type="checkbox"> {{ ingredient }}</li>
+{%- endfor %}
 </ul>
 {%- endif %}
-
 </aside>
