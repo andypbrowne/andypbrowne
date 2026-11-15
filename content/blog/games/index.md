@@ -7,7 +7,7 @@ date: 2026-10-18
 tags:
   - post
   - featured
-draft: true
+draft: false
 css: /assets/css/games.css
 js: /assets/js/podcasts-2-dialog.js
 # HTML-heavy page: Markdown would wrap tiles in <p> and break the grid.
@@ -71,7 +71,7 @@ resources:
   - title: LEGO Brawls
     image: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/84/7f/63847fb5-8fde-fce2-0c5a-2ccdeb443aa6/1-_DragonsRising_2778x1284_010__U00283_U0029.png/960x444bb.webp"
     alt: "LEGO minifigures brawling on a rocky platform with a dragon"
-    description: We play Super Smash Brothers with cousins, but this is a great Apple Arcade alternative.
+    description: An Apple Arcade alternative to Super Smash Brothers. We still play Smash with cousins, but this fills the gap at home.
     link: "https://www.legobrawlsgame.com/"
     developer: Red Games Co.
     genre: Brawler
@@ -225,10 +225,11 @@ resources:
 
 <h2>Try next</h2>
 
-<p>Based on what’s already on this list — short stories, quiet puzzles, and beautiful places — these are the four to try next:</p>
+<p>Based on what’s already on this list — short stories, quiet puzzles, and beautiful places — these are the five to try next:</p>
 
 <ol>
   <li><a href="https://store.steampowered.com/app/1055540/A_Short_Hike/">A Short Hike</a> — a small, kind climb; closest to Alba and Donut County</li>
+  <li><a href="https://apps.apple.com/us/app/lego-builders-journey/id1441636691">LEGO Builder’s Journey</a> — Monument Valley with bricks; quiet Apple Arcade sessions</li>
   <li><a href="https://store.steampowered.com/app/1927740/Monument_Valley_2/">Monument Valley 2</a> — the sequel, from the same studio as Alba</li>
   <li><a href="https://apps.apple.com/us/app/assemble-with-care/id6459060454">Assemble with Care</a> — a short ustwo story about fixing objects for people</li>
   <li><a href="https://store.steampowered.com/app/581270/Old_Mans_Journey/">Old Man’s Journey</a> — a wordless walk, closer to Florence than to Gorogoa</li>
