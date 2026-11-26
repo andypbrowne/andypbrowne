@@ -7,7 +7,7 @@ date: 2026-11-07
 tags:
   - recipe
   - post
-draft: true
+draft: false
 ingredients:
   - 2 cups all-purpose flour
   - 3 tbsp sugar
