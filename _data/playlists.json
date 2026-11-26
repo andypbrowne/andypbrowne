@@ -1,0 +1,75 @@
+[
+  {
+    "title": "Discovery",
+    "kind": "show",
+    "cover": "/assets/images/playlists/discovery.jpg",
+    "coverAlt": "Playlist cover for Discovery",
+    "cadence": "Refreshed every Friday",
+    "blurb": "Jams curates this from KEXP, KCRW, NTS, and The Current. Songs I add stay. Songs I take off don’t come back."
+  },
+  {
+    "title": "Pidge Picks",
+    "kind": "show",
+    "cover": "/assets/images/playlists/pidge-picks.jpg",
+    "coverAlt": "Playlist cover for Pidge Picks",
+    "cadence": "Refreshed every Saturday",
+    "blurb": "Songs from Clay Pigeon’s Wake n’ Bake on WFMU, in the order they aired."
+  },
+  {
+    "title": "Goddamn Crawler Music",
+    "kind": "soundtrack",
+    "cover": "/assets/images/playlists/goddamn-crawler-music.jpg",
+    "coverAlt": "Playlist cover for Goddamn Crawler Music",
+    "blurb": "For the Dungeon Crawler Carl books.",
+    "books": [
+      { "title": "Dungeon Crawler Carl", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-dungeon-crawler-carl" },
+      { "title": "Carl's Doomsday Scenario", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-carl-s-doomsday-scenario" },
+      { "title": "The Dungeon Anarchist's Cookbook", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-dungeon-anarchist-s-cookbook" },
+      { "title": "The Gate of the Feral Gods", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-gate-of-the-feral-gods" },
+      { "title": "The Butcher's Masquerade", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-butcher-s-masquerade" },
+      { "title": "The Eye of the Bedlam Bride", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-eye-of-the-bedlam-bride" },
+      { "title": "This Inevitable Ruin", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-this-inevitable-ruin" },
+      { "title": "A Parade of Horribles", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-a-parade-of-horribles" }
+    ]
+  },
+  {
+    "title": "Cede Nothing",
+    "kind": "soundtrack",
+    "cover": "/assets/images/playlists/cede-nothing.jpg",
+    "coverAlt": "Playlist cover for Cede Nothing",
+    "blurb": "For The Will of the Many.",
+    "books": [
+      { "title": "The Will of the Many", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-will-of-the-many" }
+    ]
+  },
+  {
+    "title": "Gilded Barrier",
+    "kind": "soundtrack",
+    "cover": "/assets/images/playlists/gilded-barrier.jpg",
+    "coverAlt": "Playlist cover for Gilded Barrier",
+    "blurb": "For Blood Over Bright Haven.",
+    "books": [
+      { "title": "Blood Over Bright Haven", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-blood-over-bright-haven" }
+    ]
+  },
+  {
+    "title": "LIFEBLOOD",
+    "kind": "soundtrack",
+    "cover": "/assets/images/playlists/lifeblood.jpg",
+    "coverAlt": "Playlist cover for LIFEBLOOD",
+    "blurb": "For The Art of Fighting.",
+    "books": [
+      { "title": "The Art of Fighting", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-art-of-fighting" }
+    ]
+  },
+  {
+    "title": "Break the Chains",
+    "kind": "soundtrack",
+    "cover": "/assets/images/playlists/break-the-chains.jpg",
+    "coverAlt": "Playlist cover for Break the Chains",
+    "blurb": "One mix for the Red Rising series.",
+    "books": [
+      { "title": "Red Rising", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-red-rising" }
+    ]
+  }
+]

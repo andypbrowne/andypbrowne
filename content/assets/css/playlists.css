@@ -1,0 +1,73 @@
+@import url("/assets/css/podcasts-2.css");
+
+/* This page is already full width. Don’t pull the podcast grid outside the column. */
+.podcast-layout {
+	width: 100%;
+	max-width: none;
+	margin-inline: 0;
+}
+
+a.podcast-tile-trigger,
+a.podcast-tile-trigger:link,
+a.podcast-tile-trigger:visited,
+a.podcast-tile-trigger:hover,
+a.podcast-tile-trigger:active {
+	color: var(--text-color);
+}
+
+.podcast-tile-trigger:has(.playlist-fallback) {
+	padding: 0;
+}
+
+.playlist-fallback {
+	display: flex;
+	align-items: flex-end;
+	width: 100%;
+	aspect-ratio: 1;
+	margin: 0;
+	padding: 0.85rem;
+	border-radius: var(--border-radius);
+	border: 1px solid var(--subtle-border);
+	background-color: var(--color-base-bg);
+	background-image: radial-gradient(color-mix(in srgb, var(--text-color) 14%, transparent) 0.6px, transparent 0.6px);
+	background-size: 5px 5px;
+	font-family: var(--font-family-cedar);
+	font-weight: 900;
+	font-variation-settings: "wght" 850;
+	font-size: var(--font-size-lg);
+	line-height: 1.05;
+	text-wrap: balance;
+}
+
+.podcast-panel-media .playlist-fallback {
+	height: 100%;
+	aspect-ratio: auto;
+	border: 0;
+	border-radius: inherit;
+}
+
+/* .podcast-panel-content h3:has(+ .playlist-cadence) {
+	margin-bottom: 0.2rem;
+} */
+
+.playlist-cadence {
+	margin: 0 0 0.85rem;
+	font-size: var(--font-size-base);
+	font-weight: 450;
+	font-variation-settings: "wght" 450;
+	line-height: 1.35;
+	color: color-mix(in srgb, var(--text-color) 68%, transparent);
+}
+
+.playlist-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-top: 1.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.podcast-tile-trigger .playlist-fallback {
+		transition: none;
+	}
+}

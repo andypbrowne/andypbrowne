@@ -1,0 +1,167 @@
+---
+title: Playlists
+description: Weekly mixes from the radio, plus soundtracks for books I’m reading.
+layout: layouts/home.njk
+css: /assets/css/playlists.css
+js: /assets/js/podcasts-2-dialog.js
+---
+
+<h1>{{ title }}</h1>
+
+<p>Weekly mixes from the radio, plus soundtracks for books I’m reading.</p>
+<p>Jams curates. Andrew listens, adds, and vetoes.</p>
+
+<section class="podcast-readable-list" aria-label="Playlists">
+  {% for item in playlists %}
+  <article class="podcast-readable-item">
+    {% if item.cover %}
+    <img class="podcast-readable-cover" src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.title) }}" width="200" height="200" loading="lazy">
+    {% endif %}
+    <div class="podcast-readable-body">
+      <h2>{{ item.title }}</h2>
+      {% if item.cadence %}
+      <p>{{ item.cadence }}</p>
+      {% endif %}
+      {% if item.blurb %}
+      <p>{{ item.blurb }}</p>
+      {% endif %}
+      {% if item.appleUrl or item.spotifyUrl %}
+      <ul>
+        {% if item.appleUrl %}
+        <li><a href="{{ item.appleUrl }}" rel="noreferrer noopener" target="_blank">Listen on Apple Music</a></li>
+        {% endif %}
+        {% if item.spotifyUrl %}
+        <li><a href="{{ item.spotifyUrl }}" rel="noreferrer noopener" target="_blank">Listen on Spotify</a></li>
+        {% endif %}
+      </ul>
+      {% endif %}
+      {% if item.books and item.books.length %}
+      <h3>On the shelf</h3>
+      <ul>
+        {% for book in item.books %}
+        <li><a href="{{ book.href }}">{{ book.title }}</a></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
+{% macro cover(item) %}
+  {% if item.cover %}
+  <img class="podcast-cover-image" src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.title) }}" width="600" height="600" decoding="async" loading="lazy">
+  <h3 class="podcast-cover-title">{{ item.title }}</h3>
+  {% else %}
+  <span class="playlist-fallback">{{ item.title }}</span>
+  {% endif %}
+{% endmacro %}
+
+<div class="podcast-layout">
+  <fieldset class="podcast-filters filtering">
+    <legend class="vh">Filter playlists</legend>
+    <div class="overflow">
+      <div>
+        <input name="podcast-filter" id="playlist-filter-all" type="radio" value="all" checked>
+        <label for="playlist-filter-all">All <span class="filter-count">({{ playlistKinds.all }})</span></label>
+      </div>
+      <div>
+        <input name="podcast-filter" id="playlist-filter-show" type="radio" value="show">
+        <label for="playlist-filter-show">Shows <span class="filter-count">({{ playlistKinds.show }})</span></label>
+      </div>
+      <div>
+        <input name="podcast-filter" id="playlist-filter-soundtrack" type="radio" value="soundtrack">
+        <label for="playlist-filter-soundtrack">Soundtracks <span class="filter-count">({{ playlistKinds.soundtrack }})</span></label>
+      </div>
+    </div>
+  </fieldset>
+
+  <div class="podcast-grid">
+    {% for item in playlists %}
+    <div class="podcast-tile" data-tags="{{ item.kind }}">
+      <a
+        class="podcast-tile-trigger"
+        href="#playlist-dialog-{{ loop.index0 }}"
+        data-dialog-target="playlist-dialog-{{ loop.index0 }}"
+        aria-haspopup="dialog"
+        aria-controls="playlist-dialog-{{ loop.index0 }}"
+        aria-label="Open details for {{ item.title }}"
+      >
+        {{ cover(item) | safe }}
+      </a>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% for item in playlists %}
+  {% set prevIndex = loop.index0 - 1 %}
+  {% if prevIndex < 0 %}{% set prevIndex = playlists.length - 1 %}{% endif %}
+  {% set nextIndex = loop.index0 + 1 %}
+  {% if nextIndex >= playlists.length %}{% set nextIndex = 0 %}{% endif %}
+  <dialog id="playlist-dialog-{{ loop.index0 }}" class="podcast-dialog" aria-labelledby="playlist-title-{{ loop.index0 }}">
+    <div class="podcast-panel">
+      <div class="podcast-panel-topbar">
+        <div class="podcast-panel-nav-controls" aria-label="Browse playlists">
+          <button type="button" class="podcast-panel-nav-button" data-dialog-nav="playlist-dialog-{{ prevIndex }}" aria-label="Previous playlist">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path d="M15 6L9 12L15 18"></path>
+            </svg>
+          </button>
+          <button type="button" class="podcast-panel-nav-button" data-dialog-nav="playlist-dialog-{{ nextIndex }}" aria-label="Next playlist">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path d="M9 6L15 12L9 18"></path>
+            </svg>
+          </button>
+        </div>
+        <button type="button" class="podcast-panel-close" data-dialog-close aria-label="Close playlist details">
+          <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+            <path d="M6 6L18 18M18 6L6 18"></path>
+          </svg>
+          <span class="visually-hidden">Close</span>
+        </button>
+      </div>
+      <div class="podcast-panel-media">
+        {% if item.cover %}
+        <img src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.title) }}" width="600" height="600" decoding="async">
+        {% else %}
+        <span class="playlist-fallback">{{ item.title }}</span>
+        {% endif %}
+      </div>
+      <div class="podcast-panel-content">
+        <h3 id="playlist-title-{{ loop.index0 }}">{{ item.title }}</h3>
+        {% if item.cadence %}
+        <p class="playlist-cadence">{{ item.cadence }}</p>
+        {% endif %}
+        {% if item.blurb %}
+        <p>{{ item.blurb }}</p>
+        {% endif %}
+        {% if item.notes and item.notes.length %}
+        <ul>
+          {% for note in item.notes %}
+          <li>{% if note.title %}<strong>{{ note.title }}</strong> {% endif %}{{ note.note }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if item.appleUrl or item.spotifyUrl %}
+        <div class="playlist-actions">
+          {% if item.appleUrl %}
+          <a class="action-pill" href="{{ item.appleUrl }}" rel="noreferrer noopener" target="_blank">Listen on Apple Music</a>
+          {% endif %}
+          {% if item.spotifyUrl %}
+          <a class="action-pill" href="{{ item.spotifyUrl }}" rel="noreferrer noopener" target="_blank">Listen on Spotify</a>
+          {% endif %}
+        </div>
+        {% endif %}
+        {% if item.books and item.books.length %}
+        <h4>On the shelf</h4>
+        <ul>
+          {% for book in item.books %}
+          <li><a href="{{ book.href }}">{{ book.title }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+    </div>
+  </dialog>
+{% endfor %}

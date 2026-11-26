@@ -16,6 +16,7 @@ module.exports = async function() {
 		{ name: 'Archive', description: 'View all blog posts', url: '/blog/' },
 		{ name: 'Tags', description: 'Explore posts by tag', url: '/tags/' },
 		{ name: 'Bookshelf', description: 'Browse book collection', url: '/bookshelf/' },
+		{ name: 'Playlists', description: 'Radio mixes and reading soundtracks', url: '/playlists/' },
 		{ name: 'About', description: 'Learn more about Andy', url: '/about/' },
 		{ name: 'CV', description: 'View resume/CV', url: '/cv/' },
 		{ name: 'Likes', description: 'Saved articles and links', url: '/likes/' },
