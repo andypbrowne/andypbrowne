@@ -116,6 +116,14 @@ resources:
     tags:
       - technology
       - news
+  - title: Machine Gods
+    image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8d/6c/90/8d6c90b3-3b4e-3235-0746-c7326bc2e12e/mza_18068913614183282606.jpg/600x600bb.jpg
+    alt: Cover of Machine Gods from NPR, with gold circuit patterns and the names Casey Newton and Kevin Roose
+    description: Kevin Roose and Casey Newton’s NPR show on the AI future—news, analysis, and interviews with the people building it. Same hosts as Hard Fork, twice a week.
+    link: "https://www.npr.org/podcasts/g-s1-143588/machine-gods"
+    tags:
+      - technology
+      - news
   - title: Today, Explained
     image: https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/bc/e4/57bce477-b6e7-ba7d-5bca-6289f3f32e26/mza_17986217629149107841.jpeg/600x600bb.webp
     alt: Cover of Today explained podcast
