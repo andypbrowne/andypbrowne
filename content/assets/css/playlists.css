@@ -59,6 +59,12 @@ a.podcast-tile-trigger:active {
 	color: color-mix(in srgb, var(--text-color) 68%, transparent);
 }
 
+.podcast-panel-content ul:has(> li:only-child),
+.podcast-readable-body ul:has(> li:only-child) {
+	list-style: none;
+	padding-left: 0;
+}
+
 .playlist-actions {
 	display: flex;
 	flex-wrap: wrap;
