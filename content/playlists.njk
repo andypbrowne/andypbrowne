@@ -8,17 +8,16 @@ js: /assets/js/podcasts-2-dialog.js
 
 <h1>{{ title }}</h1>
 
-<p>Weekly mixes from the radio, plus soundtracks for books I’m reading.</p>
-<p>Jams curates. Andrew listens, adds, and vetoes.</p>
+<p>Weekly mixes from the radio, plus soundtracks for books I’m reading. An agent named jams curates. I listen, add, and vetoe.</p>
 
 <section class="podcast-readable-list" aria-label="Playlists">
   {% for item in playlists %}
   <article class="podcast-readable-item">
     {% if item.cover %}
-    <img class="podcast-readable-cover" src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.title) }}" width="200" height="200" loading="lazy">
+    <img class="podcast-readable-cover" src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.name) }}" width="200" height="200" loading="lazy">
     {% endif %}
     <div class="podcast-readable-body">
-      <h2>{{ item.title }}</h2>
+      <h2>{{ item.name }}</h2>
       {% if item.cadence %}
       <p>{{ item.cadence }}</p>
       {% endif %}
@@ -50,10 +49,10 @@ js: /assets/js/podcasts-2-dialog.js
 
 {% macro cover(item) %}
   {% if item.cover %}
-  <img class="podcast-cover-image" src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.title) }}" width="600" height="600" decoding="async" loading="lazy">
-  <h3 class="podcast-cover-title">{{ item.title }}</h3>
+  <img class="podcast-cover-image" src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.name) }}" width="600" height="600" decoding="async" loading="lazy">
+  <h3 class="podcast-cover-title">{{ item.name }}</h3>
   {% else %}
-  <span class="playlist-fallback">{{ item.title }}</span>
+  <span class="playlist-fallback">{{ item.name }}</span>
   {% endif %}
 {% endmacro %}
 
@@ -66,8 +65,8 @@ js: /assets/js/podcasts-2-dialog.js
         <label for="playlist-filter-all">All <span class="filter-count">({{ playlistKinds.all }})</span></label>
       </div>
       <div>
-        <input name="podcast-filter" id="playlist-filter-show" type="radio" value="show">
-        <label for="playlist-filter-show">Shows <span class="filter-count">({{ playlistKinds.show }})</span></label>
+        <input name="podcast-filter" id="playlist-filter-show" type="radio" value="weekly">
+        <label for="playlist-filter-show">Shows <span class="filter-count">({{ playlistKinds.weekly }})</span></label>
       </div>
       <div>
         <input name="podcast-filter" id="playlist-filter-soundtrack" type="radio" value="soundtrack">
@@ -85,7 +84,7 @@ js: /assets/js/podcasts-2-dialog.js
         data-dialog-target="playlist-dialog-{{ loop.index0 }}"
         aria-haspopup="dialog"
         aria-controls="playlist-dialog-{{ loop.index0 }}"
-        aria-label="Open details for {{ item.title }}"
+        aria-label="Open details for {{ item.name }}"
       >
         {{ cover(item) | safe }}
       </a>
@@ -123,13 +122,13 @@ js: /assets/js/podcasts-2-dialog.js
       </div>
       <div class="podcast-panel-media">
         {% if item.cover %}
-        <img src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.title) }}" width="600" height="600" decoding="async">
+        <img src="{{ item.cover }}" alt="{{ item.coverAlt or ('Cover art for ' + item.name) }}" width="600" height="600" decoding="async">
         {% else %}
-        <span class="playlist-fallback">{{ item.title }}</span>
+        <span class="playlist-fallback">{{ item.name }}</span>
         {% endif %}
       </div>
       <div class="podcast-panel-content">
-        <h3 id="playlist-title-{{ loop.index0 }}">{{ item.title }}</h3>
+        <h3 id="playlist-title-{{ loop.index0 }}">{{ item.name }}</h3>
         {% if item.cadence %}
         <p class="playlist-cadence">{{ item.cadence }}</p>
         {% endif %}

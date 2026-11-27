@@ -7,7 +7,7 @@ module.exports = function () {
 	const count = (kind) => items.filter((item) => item && item.kind === kind).length;
 	return {
 		all: items.length,
-		show: count("show"),
+		weekly: count("weekly"),
 		soundtrack: count("soundtrack"),
 	};
 };

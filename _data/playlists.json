@@ -1,26 +1,35 @@
 [
   {
-    "title": "Discovery",
-    "kind": "show",
-    "cover": "/assets/images/playlists/discovery.jpg",
-    "coverAlt": "Playlist cover for Discovery",
+    "slug": "discovery",
+    "name": "Finders Keepers",
+    "kind": "weekly",
     "cadence": "Refreshed every Friday",
-    "blurb": "Jams curates this from KEXP, KCRW, NTS, and The Current. Songs I add stay. Songs I take off don’t come back."
+    "blurb": "Jams curates this from KEXP, KCRW, NTS, and The Current. Songs I add stay. Songs I take off don’t come back.",
+    "appleUrl": "https://music.apple.com/us/playlist/discovery-0005/pl.u-LdbqqBgC9PL55",
+    "spotifyUrl": null,
+    "cover": "/assets/images/playlists/discovery.jpg",
+    "coverAlt": "Playlist cover for Finders Keepers"
   },
   {
-    "title": "Pidge Picks",
-    "kind": "show",
-    "cover": "/assets/images/playlists/pidge-picks.jpg",
-    "coverAlt": "Playlist cover for Pidge Picks",
+    "slug": "pidge-picks",
+    "name": "Pidge Picks",
+    "kind": "weekly",
     "cadence": "Refreshed every Saturday",
-    "blurb": "Songs from Clay Pigeon’s Wake n’ Bake on WFMU, in the order they aired."
+    "blurb": "Songs from Clay Pigeon’s Wake n’ Bake on WFMU, in the order they aired.",
+    "appleUrl": "https://music.apple.com/us/playlist/pidge-picks-0004/pl.u-Ldbqqldt9PL55",
+    "spotifyUrl": null,
+    "cover": "/assets/images/playlists/pidge-picks.jpg",
+    "coverAlt": "Playlist cover for Pidge Picks"
   },
   {
-    "title": "Goddamn Crawler Music",
+    "slug": "goddamn-crawler-music",
+    "name": "Goddamn Crawler Music",
     "kind": "soundtrack",
+    "blurb": "For the Dungeon Crawler Carl books.",
+    "appleUrl": "https://music.apple.com/us/playlist/goddamn-crawler-music/pl.u-6mo4483I2LM44",
+    "spotifyUrl": null,
     "cover": "/assets/images/playlists/goddamn-crawler-music.jpg",
     "coverAlt": "Playlist cover for Goddamn Crawler Music",
-    "blurb": "For the Dungeon Crawler Carl books.",
     "books": [
       { "title": "Dungeon Crawler Carl", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-dungeon-crawler-carl" },
       { "title": "Carl's Doomsday Scenario", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-carl-s-doomsday-scenario" },
@@ -33,43 +42,65 @@
     ]
   },
   {
-    "title": "Cede Nothing",
+    "slug": "cede-nothing",
+    "name": "Cede Nothing",
     "kind": "soundtrack",
+    "blurb": "For The Will of the Many.",
+    "appleUrl": "https://music.apple.com/us/playlist/cede-nothing/pl.u-BNA66JVTGbBYY",
+    "spotifyUrl": null,
     "cover": "/assets/images/playlists/cede-nothing.jpg",
     "coverAlt": "Playlist cover for Cede Nothing",
-    "blurb": "For The Will of the Many.",
     "books": [
       { "title": "The Will of the Many", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-will-of-the-many" }
     ]
   },
   {
-    "title": "Gilded Barrier",
+    "slug": "gilded-barrier",
+    "name": "Gilded Barrier",
     "kind": "soundtrack",
+    "blurb": "For Blood Over Bright Haven.",
+    "appleUrl": "https://music.apple.com/us/playlist/gilded-barrier/pl.u-Ldbqqj5C9PL55",
+    "spotifyUrl": null,
     "cover": "/assets/images/playlists/gilded-barrier.jpg",
     "coverAlt": "Playlist cover for Gilded Barrier",
-    "blurb": "For Blood Over Bright Haven.",
     "books": [
       { "title": "Blood Over Bright Haven", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-blood-over-bright-haven" }
     ]
   },
   {
-    "title": "LIFEBLOOD",
+    "slug": "lifeblood",
+    "name": "LIFEBLOOD",
     "kind": "soundtrack",
+    "blurb": "For The Art of Fighting.",
+    "appleUrl": "https://music.apple.com/us/playlist/lifeblood/pl.u-ZmbllxaTK2yZZ",
+    "spotifyUrl": null,
     "cover": "/assets/images/playlists/lifeblood.jpg",
     "coverAlt": "Playlist cover for LIFEBLOOD",
-    "blurb": "For The Art of Fighting.",
     "books": [
       { "title": "The Art of Fighting", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-the-art-of-fighting" }
     ]
   },
   {
-    "title": "Break the Chains",
+    "slug": "break-the-chains",
+    "name": "Break the Chains",
     "kind": "soundtrack",
+    "blurb": "One mix for the Red Rising series.",
+    "appleUrl": "https://music.apple.com/us/playlist/break-the-chains/pl.u-LdbqqeBT9PL55",
+    "spotifyUrl": null,
     "cover": "/assets/images/playlists/break-the-chains.jpg",
     "coverAlt": "Playlist cover for Break the Chains",
-    "blurb": "One mix for the Red Rising series.",
     "books": [
       { "title": "Red Rising", "href": "/bookshelf/?tag=all&status=all&group=1#book-2026-red-rising" }
     ]
+  },
+  {
+    "slug": "subtle-art",
+    "name": "Don't Try",
+    "kind": "soundtrack",
+    "blurb": "For The Subtle Art of Not Giving a F*ck.",
+    "appleUrl": "https://music.apple.com/us/playlist/dont-try/pl.u-PDb44zVsMRmJJ",
+    "spotifyUrl": null,
+    "cover": "/assets/images/playlists/subtle-art.jpg",
+    "coverAlt": "Playlist cover for Don't Try"
   }
 ]
