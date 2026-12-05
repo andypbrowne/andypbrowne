@@ -136,10 +136,11 @@ module.exports = function(eleventyConfig) {
 		return (tags || []).filter(tag => ["all", "nav", "post", "posts"].indexOf(tag) === -1);
 	});
 
-	// Filter books to exclude want-to-read status
+	// Year tally for the Read filter: finished books and ones still in progress.
+	// Want-to-read and did-not-finish stay out of that count.
 	eleventyConfig.addFilter("readBooks", (books) => {
 		if (!Array.isArray(books)) return [];
-		return books.filter(book => book.status !== 'want-to-read');
+		return books.filter(book => book.status === 'read' || book.status === 'currently-reading');
 	});
 
 	// Extract domain from URL

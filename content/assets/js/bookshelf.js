@@ -166,6 +166,23 @@ document.addEventListener('DOMContentLoaded', function() {
     return counts;
   }
 
+  function updateBookCounts() {
+    const show = currentStatus === 'read' && groupByYears;
+    headers.forEach((header) => {
+      const el = header.querySelector('span.bookcount');
+      if (!el) return;
+      const list = header.nextElementSibling;
+      const cards = list ? list.querySelectorAll('.book-card, .filter-grid-item') : [];
+      let count = 0;
+      cards.forEach((card) => {
+        const status = (card.getAttribute('data-status') || '').toLowerCase();
+        if (status === 'read' || status === 'currently-reading') count += 1;
+      });
+      el.textContent = count === 1 ? '1 Book Read' : `${count} Books Read`;
+      el.hidden = !show || count === 0;
+    });
+  }
+
   function countForStatus(statusKey) {
     if (!statusKey || statusKey === 'all') return bookCards.length;
     return bookCards.filter(c => statusMatchesKey((c.getAttribute('data-status') || '').toLowerCase(), statusKey)).length;
