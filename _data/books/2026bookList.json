@@ -344,8 +344,8 @@
     "author": "The School of Life",
     "type": "book",
     "tags": ["psychology", "philosophy", "creativity"],
-    "status": "currently-reading",
-    "description": ""
+    "status": "read",
+    "description": "Picked this up at the Art of Play store. Its a great way to reflect and be mindful. Came at the right time!"
   },
   {
     "cover": "https://m.media-amazon.com/images/I/51kD6K4Bx9L._SY445_SX342_FMwebp_.jpg",
@@ -430,8 +430,8 @@
     "author": "James Islington",
     "type": "book",
     "tags": ["fantasy", "fiction"],
-    "status": "currently-reading",
-    "description": "Loaned to me by my neighbor."
+    "status": "read",
+    "description": "Loaned to me by my neighbor. This title turned out really great and I'm excited to continue the series."
   },
   {
     "cover": "https://www.oreilly.com/covers/urn:orm:book:9780321648747/522w/",
@@ -538,7 +538,7 @@
     "author": "Priya Parker",
     "type": "book",
     "tags": ["business", "group-help"],
-    "status": "currently-reading",
+    "status": "read",
     "description": "Got to go to the launch event and got my copy signed for a friend."
   },
   {
@@ -575,6 +575,30 @@
     "type": "magazine",
     "tags": ["nature"],
     "status": "read",
+    "description": ""
+  },
+  {
+    "cover": "https://covers.openlibrary.org/b/isbn/9781982141233-L.jpg",
+    "coverAlt": "Cover of The Strength of the Few: a dark pyramid rises over a pale desert while cloaked figures and birds cross a stormy sky",
+    "link": "https://www.simonandschuster.com/books/The-Strength-of-the-Few/James-Islington/Hierarchy/9781982141233",
+    "title": "The Strength of the Few",
+    "subTitle": "Hierarchy, Book 2",
+    "author": "James Islington",
+    "type": "book",
+    "tags": ["fantasy", "fiction"],
+    "status": "currently-reading",
+    "description": ""
+  },
+  {
+    "cover": "https://covers.openlibrary.org/b/isbn/9780765350381-L.jpg",
+    "coverAlt": "Cover of Mistborn: a woman in a dark cloak looks back over her shoulder against a red, misty city skyline",
+    "link": "https://openlibrary.org/books/OL24945060M/Mistborn",
+    "title": "Mistborn",
+    "subTitle": "The Final Empire",
+    "author": "Brandon Sanderson",
+    "type": "book",
+    "tags": ["fantasy", "fiction"],
+    "status": "want-to-read",
     "description": ""
   }
 ]
