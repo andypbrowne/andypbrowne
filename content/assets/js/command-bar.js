@@ -4,8 +4,11 @@
  *
  * Extensible architecture:
  * - Navigation commands (pages, blog posts)
- * - Future: theme toggle, search, custom actions
+ * - Theme commands (light, dark, system)
+ * - Future: search, custom actions
  */
+
+import { getPreference, setPreference } from "./theme.js";
 
 const CMD_REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 const CMD_VT = {
@@ -152,7 +155,33 @@ class CommandBar {
 			action: () => this.navigate("/bookshelf/"),
 		};
 
+		const themeCommands = [
+			["light", "Theme: Light"],
+			["dark", "Theme: Dark"],
+			["system", "Theme: System"],
+		].map(([theme, name]) => ({
+			name,
+			theme,
+			keywords: "toggle",
+			description: "Switch color theme",
+			action: () => {
+				setPreference(theme);
+				this.close();
+			},
+		}));
+
+		this.commands = [...themeCommands, ...this.commands];
+		this.refreshThemeCommands();
+
 		this.filteredCommands = [...this.commands];
+	}
+
+	refreshThemeCommands() {
+		const current = getPreference();
+		for (const cmd of this.commands) {
+			if (!cmd.theme) continue;
+			cmd.description = cmd.theme === current ? "Current" : "Switch color theme";
+		}
 	}
 
 	isBookPreview(raw) {
@@ -249,10 +278,14 @@ class CommandBar {
 		}
 
 		const lowerQuery = raw.toLowerCase();
+		this.refreshThemeCommands();
 		const scored = this.commands
 			.map((cmd) => ({
 				cmd,
-				score: this.calculateFuzzyScore(cmd.name, lowerQuery),
+				score: Math.max(
+					this.calculateFuzzyScore(cmd.name, lowerQuery),
+					cmd.keywords ? this.calculateFuzzyScore(cmd.keywords, lowerQuery) : 0,
+				),
 			}))
 			.filter((item) => item.score > 0);
 

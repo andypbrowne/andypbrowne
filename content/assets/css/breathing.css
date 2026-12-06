@@ -56,6 +56,16 @@ img.custom-size-image {
     opacity: .8;
 }
 
+@media (prefers-color-scheme: dark) {
+	:where(:root:not([data-theme="light"])) .card img:hover {
+		opacity: .6;
+	}
+}
+
+:where(:root[data-theme="dark"]) .card img:hover {
+	opacity: .6;
+}
+
 .card .card-body {
     display: block;
     height: 100%;

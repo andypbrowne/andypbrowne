@@ -1,7 +1,11 @@
 @media (prefers-color-scheme: dark) {
-    figure.sketch img {
+    :where(:root:not([data-theme="light"])) figure.sketch img {
 	    filter: invert(1);
     }
+}
+
+:where(:root[data-theme="dark"]) figure.sketch img {
+	filter: invert(1);
 }
 sub { font-variant-position: sub; }
 sup { font-variant-position: super; }

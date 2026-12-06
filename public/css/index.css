@@ -82,6 +82,7 @@
 
 /* Theme colors */
 :root {
+	color-scheme: light dark;
 	--color-gray-20: #e0e0e0;
 	--color-gray-40: #C0C0C0;
 	--color-gray-60: #787878;
@@ -107,8 +108,43 @@
 	--syntax-tab-size: 2;
 }
 
+:root[data-theme="light"] {
+	color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+	color-scheme: dark;
+	--color-gray-20: #333;
+	--color-gray-40: #787878;
+	--color-gray-60: #C0C0C0;
+	--color-gray-80: #e0e0e0;
+
+	/* --color-midnight-20: #0F2B42; */
+	--color-midnight-20: #152434;
+	--color-midnight-40: #496174;
+	--color-midnight-60: #7792a9;
+	--color-midnight-80: #E3E4E5;
+
+	--color-aside: var(--color-midnight-20);
+	--subtle-border: #2b3e5166;
+
+	/* --text-color: var(--color-midnight-20); */
+	--text-color-link: #1493fb;
+	--text-color-link-active: #6969f7;
+	--text-color-link-visited: #a6a6f8;
+
+	/* --color-base-bg: #15202b; */
+	--color-base-bg: #101C27;
+}
+
+:where(:root[data-theme="dark"]) img {
+	opacity: .6;
+	filter: brightness(.8) contrast(1.2);
+}
+
 @media (prefers-color-scheme: dark) {
-	:root {
+	:root:not([data-theme="light"]) {
+		color-scheme: dark;
 		--color-gray-20: #333;
 		--color-gray-40: #787878;
 		--color-gray-60: #C0C0C0;
@@ -130,15 +166,11 @@
 
 		/* --color-base-bg: #15202b; */
 		--color-base-bg: #101C27;
-		
 	}
 
-	img {
+	:where(:root:not([data-theme="light"])) img {
 		opacity: .6;
-    	transition: opacity .5s ease-in-out;
-	}
-	img:hover {
-		opacity: 1;
+		filter: brightness(.8) contrast(1.2);
 	}
 }
 
@@ -438,6 +470,16 @@ li.postlist-item a picture img {
 }
 li.postlist-item a picture img:hover {
 	opacity: .8;
+}
+
+@media (prefers-color-scheme: dark) {
+	:where(:root:not([data-theme="light"])) li.postlist-item a picture img:hover {
+		opacity: .6;
+	}
+}
+
+:where(:root[data-theme="dark"]) li.postlist-item a picture img:hover {
+	opacity: .6;
 }
 img {
 	width: 100%;
@@ -751,13 +793,22 @@ img.book-graphic {
 }
 
 @media (prefers-color-scheme: dark) {
-    figure.sketch img, 
-	img.sketch {
+    :where(:root:not([data-theme="light"])) figure.sketch img,
+	:where(:root:not([data-theme="light"])) img.sketch {
 	    filter: invert(1);
     }
-	img.book-graphic {
+	:where(:root:not([data-theme="light"])) img.book-graphic {
 		mix-blend-mode: screen;
 	}
+}
+
+:where(:root[data-theme="dark"]) figure.sketch img,
+:where(:root[data-theme="dark"]) img.sketch {
+	filter: invert(1);
+}
+
+:where(:root[data-theme="dark"]) img.book-graphic {
+	mix-blend-mode: screen;
 }
 
 sub { font-variant-position: sub; }
@@ -1377,6 +1428,7 @@ footer .footer-container {
 header > div {
 	display: flex;
 	align-items: center;
+	flex-wrap: wrap;
 	vertical-align: middle;
 	gap: 1rem;
 }
@@ -1423,10 +1475,81 @@ footer .footer-links {
 	text-decoration: none;
 }
 
-@media screen and (min-width: 650px) {
-	span.view-mode:before {
-		content: "👋 Internet Traveler";
+.theme-trigger {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 0.15rem;
+	border: 0;
+	background: transparent;
+	color: var(--text-color-link);
+	cursor: pointer;
+	line-height: 0;
+}
+
+.theme-trigger:hover,
+.theme-trigger:active {
+	color: var(--text-color-link-active);
+}
+
+.theme-icon {
+	display: block;
+}
+
+.theme-menu {
+	padding: 0.35rem;
+	margin: 0;
+	border: 1px solid var(--subtle-border);
+	border-radius: var(--border-radius);
+	background: var(--color-base-bg);
+	color: var(--text-color);
+	font-size: var(--font-size-sm);
+}
+
+.theme-menu:popover-open {
+	position: fixed;
+	inset: unset;
+	top: 4.5rem;
+	left: 1rem;
+}
+
+@supports (position-anchor: --theme-trigger) {
+	.theme-menu:popover-open {
+		inset: unset;
+		top: calc(anchor(bottom) + 0.4rem);
+		left: anchor(left);
 	}
+}
+
+.theme-switch {
+	display: flex;
+	flex-direction: column;
+	gap: 0.1rem;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	min-inline-size: 8.5rem;
+}
+
+.theme-switch label {
+	display: flex;
+	align-items: center;
+	gap: 0.45rem;
+	padding: 0.35rem 0.55rem;
+	border-radius: calc(var(--border-radius) - 4px);
+	cursor: pointer;
+}
+
+.theme-switch label:hover {
+	background: color-mix(in srgb, var(--color-midnight-40) 18%, transparent);
+}
+
+.theme-switch label:has(:checked) {
+	font-weight: 650;
+}
+
+@media screen and (min-width: 650px) {
 	footer .footer-container {
 		flex-direction: row;
 		justify-content: space-between;
@@ -1434,14 +1557,6 @@ footer .footer-links {
 	footer .footer-links {
 		flex-wrap: nowrap;
 		gap: 4rem;
-	}
-}
-
-@media (prefers-color-scheme: dark) {
-	@media screen and (min-width: 650px) {
-		span.view-mode:before {
-			content: "😎 We both love darkness";
-		}
 	}
 }
 

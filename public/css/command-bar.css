@@ -242,13 +242,21 @@
 }
 
 @media (prefers-color-scheme: dark) {
-	.command-bar-item:hover {
+	:where(:root:not([data-theme="light"])) .command-bar-item:hover {
 		background: rgba(122, 146, 169, 0.2);
 	}
 
-	.command-bar-item.selected {
+	:where(:root:not([data-theme="light"])) .command-bar-item.selected {
 		background: rgba(122, 146, 169, 0.35);
 	}
+}
+
+:where(:root[data-theme="dark"]) .command-bar-item:hover {
+	background: rgba(122, 146, 169, 0.2);
+}
+
+:where(:root[data-theme="dark"]) .command-bar-item.selected {
+	background: rgba(122, 146, 169, 0.35);
 }
 
 .command-bar-item-name {

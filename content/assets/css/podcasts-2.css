@@ -212,6 +212,18 @@ article:has(.podcast-layout) > p:first-of-type::first-letter {
     opacity: 0.9;
 }
 
+@media (prefers-color-scheme: dark) {
+	:where(:root:not([data-theme="light"])) .podcast-tile-trigger:hover img,
+	:where(:root:not([data-theme="light"])) .podcast-tile-trigger:focus-visible img {
+		opacity: .6;
+	}
+}
+
+:where(:root[data-theme="dark"]) .podcast-tile-trigger:hover img,
+:where(:root[data-theme="dark"]) .podcast-tile-trigger:focus-visible img {
+	opacity: .6;
+}
+
 .podcast-tile-trigger:focus-visible {
     outline: 2px solid var(--color-midnight-60);
     outline-offset: 4px;
