@@ -8,14 +8,14 @@
     "appleUrl": "https://music.apple.com/us/playlist/discovery-0005/pl.u-LdbqqBgC9PL55",
     "spotifyUrl": null,
     "cover": "/assets/images/playlists/discovery.jpg",
-    "coverAlt": "Playlist cover for Finders Keepers"
+    "coverAlt": "A lime-green trash bin with a Minecraft Creeper face"
   },
   {
     "slug": "pidge-picks",
     "name": "Pidge Picks",
     "kind": "weekly",
     "cadence": "Refreshed every Saturday",
-    "blurb": "Songs from Clay Pigeon’s Wake n’ Bake on WFMU, in the order they aired. Ask me about my version of this playlist that has clips from the show’s host, Clay Pigeon.",
+    "blurb": "Songs and Clay Pigeon’s talk clips from Wake with Clay Pigeon, the morning show on WFMU, in the order they aired.",
     "appleUrl": "https://music.apple.com/us/playlist/pidge-picks-0004/pl.u-Ldbqqldt9PL55",
     "spotifyUrl": null,
     "cover": "/assets/images/playlists/pidge-picks.jpg",
