@@ -6,7 +6,6 @@ description: Board games I play with my family
 date: 2026-10-24
 tags:
   - post
-  - featured
 draft: true
 css: /assets/css/board-games.css
 js: /assets/js/podcasts-2-dialog.js

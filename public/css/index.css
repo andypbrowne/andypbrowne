@@ -846,6 +846,49 @@ sup { font-variant-position: super; }
 	border-radius: var(--border-radius);
 }
 
+/* One large image on the left, two smaller images stacked on the right. */
+.image-collage {
+	display: grid;
+	gap: 0.5rem;
+	grid-template-columns: 1fr 1fr;
+}
+
+.image-collage > picture {
+	display: block;
+	min-width: 0;
+}
+
+.image-collage > picture:first-of-type {
+	grid-column: 1 / -1;
+}
+
+.image-collage img {
+	display: block;
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+}
+
+.image-collage > figcaption {
+	grid-column: 1 / -1;
+}
+
+@media screen and (min-width: 650px) {
+	.image-collage {
+		grid-template-columns: 2fr 1fr;
+	}
+
+	.image-collage > picture:first-of-type {
+		grid-column: 1;
+		grid-row: 1 / span 2;
+		height: 100%;
+	}
+
+	.image-collage > picture:first-of-type img {
+		height: 100%;
+	}
+}
+
 /* Native before/after image comparison slider (imageSlider shortcode) */
 .image-slider-figure {
 	margin-block: 2rem;

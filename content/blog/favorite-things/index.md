@@ -30,7 +30,6 @@ css: /assets/css/favorite-things.css
 	  </div>
   <div class="card-footer">
             <div class="resource-tag">favorite thing</div>
-            <hr>
         </div>
 </div>
 {% endfor %}
