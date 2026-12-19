@@ -1628,6 +1628,18 @@ footer .footer-links {
 	text-decoration: underline;
 }
 
+@media screen and (max-width: 649px) {
+	header {
+		gap: 0.7rem 1rem;
+	}
+	header > div {
+		gap: 0.55rem;
+	}
+	.nav {
+		gap: 0.95rem;
+	}
+}
+
 /* Posts list */
 .postlist {
 	list-style: none;
