@@ -14,7 +14,7 @@
   </h3>
   <p class="sub-title">{{ book.subTitle }}</p>
   <p class="author">{{ book.author }}</p>
-  {% if book.description %}
+  {% if book.description or book.relatedLink %}
   {% set _notesId = ('bn-' ~ _bookShelfSection ~ '-' ~ loop.index) | replace(' ', '-') %}
   {% set _notesAnchor = '--' ~ _notesId %}
   <button type="button" class="book-notes-trigger" popovertarget="{{ _notesId }}" style="anchor-name: {{ _notesAnchor }};">
@@ -24,7 +24,12 @@
     {% if book.graphic %}
     <img loading="lazy" class="sketch book-graphic" width="180" height="270" src="{{ book.graphic }}" alt="{{ book.graphicAlt }}" />
     {% endif %}
+    {% if book.description %}
     <p>{{ book.description | safe }}</p>
+    {% endif %}
+    {% if book.relatedLink %}
+    <p class="notes-related"><a href="{{ book.relatedLink }}">{{ book.relatedLinkLabel or (book.relatedLink | linkHost) }}</a></p>
+    {% endif %}
     <div class="notes-footer">
       <p class="notes-footer-title">{{ book.title }}</p>
       <p class="notes-footer-author">{{ book.author }}</p>

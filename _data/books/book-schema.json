@@ -84,6 +84,15 @@
       "description": {
         "type": "string",
         "description": "Personal notes or summary about the book"
+      },
+      "relatedLink": {
+        "type": "string",
+        "description": "URL related to the book, shown in the notes popover",
+        "format": "uri"
+      },
+      "relatedLinkLabel": {
+        "type": "string",
+        "description": "Visible text for relatedLink in the notes popover. Defaults to the link hostname."
       }
     }
   }
