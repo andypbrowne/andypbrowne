@@ -831,23 +831,6 @@ ol#filtered-results {
   color: var(--color-midnight-60, #222);
 }
 
-.filter-grid-item.book-find-target {
-  outline: 2px solid var(--color-midnight-80, #222);
-  outline-offset: 4px;
-  border-radius: 0.35rem;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .filter-grid-item.book-find-target {
-    animation: book-find-pulse 1.4s ease-out 1;
-  }
-}
-
-@keyframes book-find-pulse {
-  from { outline-color: var(--color-midnight-80, #222); }
-  to { outline-color: transparent; }
-}
-
 /* responsive: stack controls on narrow viewports */
 @media (max-width: 520px) {
   .status-controls {
