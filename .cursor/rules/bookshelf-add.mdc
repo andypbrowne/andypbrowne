@@ -14,7 +14,7 @@ alwaysApply: false
 - Conform to the schema. If a tag is missing, add it to `book-schema.json` in the same change.
 - Do **not** search the repo, other year files, publisher/indie product pages, or run `npm`.
 
-**Always write:** `cover`, `coverAlt`, `link`, `title`, `subTitle` (`""` if none), `author`, `type`, `tags`, `status`, `description` (`""` unless the user gives notes). Optional: `graphic`, `graphicAlt` under `/assets/images/`.
+**Always write:** `cover`, `coverAlt`, `link`, `title`, `subTitle` (`""` if none), `author`, `type`, `tags`, `status`, `description` (`""` unless the user gives notes). Optional: `graphic`, `graphicAlt` under `/assets/images/`; `relatedLink` (and `relatedLinkLabel`) when the user gives a URL related to the book.
 
 ## Covers
 

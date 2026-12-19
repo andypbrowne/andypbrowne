@@ -82,7 +82,7 @@ npm run debugstart # Dev server with debug output
 
 ### Bookshelf Feature
 - Book data stored as JSON in `_data/books/[YEAR]bookList.json`
-- Each book has: cover, coverAlt, link, title, subTitle, author, type, tags, status, description
+- Each book has: cover, coverAlt, link, title, subTitle, author, type, tags, status, description. Optional `relatedLink` (and `relatedLinkLabel`) is shown in the notes popover.
 - Custom filters in [eleventy.config.js](eleventy.config.js):
   - `mergeBookLists` - combines all year arrays
   - `titlesForTag` - filters books by tag
