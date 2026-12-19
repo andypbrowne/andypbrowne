@@ -445,7 +445,7 @@
 
 	.command-bar-input {
 		padding: 10px 12px;
-		font-size: var(--font-size-sm);
+		font-size: max(16px, 1rem);
 	}
 }
 

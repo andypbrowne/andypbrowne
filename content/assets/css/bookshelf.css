@@ -495,7 +495,7 @@ ol#filtered-results {
   background: var(--color-base-bg);
   color: var(--color-midnight-60, #222);
   border: 1px solid var(--color-midnight-80, #ccc);
-  font-size: var(--font-size-sm);
+  font-size: max(16px, 1rem);
   font-family: var(--font-family);
   font-weight: 600;
   line-height: 1.2;
@@ -718,7 +718,7 @@ ol#filtered-results {
   background: var(--color-base-bg);
   color: var(--color-midnight-60, #222);
   border: 1px solid var(--color-midnight-80, #ccc);
-  font-size: var(--font-size-sm);
+  font-size: max(16px, 1rem);
   font-family: var(--font-family);
   font-weight: 600;
   line-height: 1.2;
