@@ -281,8 +281,6 @@ document.addEventListener('DOMContentLoaded', function() {
       bookLists.forEach(l => l.style.display = 'none');
     }
 
-    bookCards.forEach(c => c.classList.remove('book-find-target'));
-
     // show empty state when no visible cards
     const visibleCount = bookCards.filter(c => c.style.display !== 'none').length;
     if (emptyStateEl) {
@@ -460,7 +458,6 @@ document.addEventListener('DOMContentLoaded', function() {
     const jumpToCard = () => {
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       card.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
-      card.classList.add('book-find-target');
       if (coversOnly) {
         const link = card.querySelector('a');
         if (link) link.focus({ preventScroll: true });
@@ -471,7 +468,6 @@ document.addEventListener('DOMContentLoaded', function() {
           heading.focus({ preventScroll: true });
         }
       }
-      window.setTimeout(() => card.classList.remove('book-find-target'), 1800);
     };
 
     requestAnimationFrame(() => requestAnimationFrame(jumpToCard));
