@@ -9,7 +9,7 @@ eleventyNavigation:
 <div class="about-page">
 <section class="bio">
 
-# About Me
+<h1 class="vh">About Me</h1>
 
 <div class="container-center">
 
@@ -36,7 +36,7 @@ Andy is a User Experience Designer. He specializes in employee experience and de
 </section>
 <section class="filter-grid-item" data-category="two">
 
-Andy is a User Experience Designer in JPMorgan Chase’s Employee Experience department. He specializes in production kits and systems that help scale design, product, and engineering efforts. Over the past decade, he has worked for the firm’s Corporate and Investment Bank, Cybersecurity department, and Design Operations team in creative roles. He has a passion for Interaction Design, User Experience Research, and Web Development. He likes to say that he brings good order and discipline to the field of design. 
+Andy is a User Experience Designer in JPMorgan Chase’s Employee Experience department. He specializes in Design Operations scaling UX design and research. Over the past decade, he has worked for the firm’s Corporate and Investment Bank and Cybersecurity department in creative roles. He has a passion for Interaction Design, User Experience Research, and Web Development. He likes to say that he makes practitioners’ lives easier, and that he brings good order and discipline to the field of design.
 
 A former US Army Captain, Andy served in the Infantry for seven years. He was assigned to a variety of positions, including platoon leader, civil military officer, operations officer, and liaison officer. Andy served in a one year-long assignment to Korea and two deployments to Iraq during Operation Iraqi Freedom.
 
@@ -47,7 +47,7 @@ For a detailed list of Andy’s activities see his <a href="/cv/">Curriculum Vit
 </section>
 <section class="filter-grid-item" data-category="three">
 
-Andy is a User Experience Designer in JPMorgan Chase’s Employee Experience department. He specializes in production kits and systems that help scale design, product, and engineering efforts. Over the past decade, he has worked for the firm’s Corporate and Investment Bank, Cybersecurity department, and Design Operations team in creative roles. He has a passion for Interaction Design, User Experience Research, and Web Development.
+Andy is a User Experience Designer in JPMorgan Chase’s Employee Experience department. He specializes in Design Operations and helps scale design and research. Over the past decade, he has worked for the firm’s Corporate and Investment Bank, Cybersecurity department, and Design Operations team in creative roles. He has a passion for Interaction Design, User Experience Research, and Web Development. He likes to say that he makes practitioners’ lives easier.
 
 A former US Army Captain, Andy served in the Infantry for seven years. He was assigned to a variety of positions, including platoon leader, civil military officer, operations officer, and liaison officer. Andy served in a one year-long assignment to Korea and two deployments to Iraq during Operation Iraqi Freedom.
 
@@ -72,7 +72,7 @@ User Research, Evaluative Testing, Interaction Design, Prototyping, Workshop Fac
 
 ## Favorite Tools
 
-Optimal Workshop, Lookback, Figma, Visual Studio Code, Affinity Suite, Davinci Resolve, JIRA, Trello…
+Figma, Visual Studio Code, Cursor, Affinity Suite, Davinci Resolve, JIRA, Trello…
 
 Read more about tools in this [post about my new computer](../blog/new-computer/)
 
