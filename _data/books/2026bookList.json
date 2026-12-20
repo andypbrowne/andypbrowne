@@ -600,5 +600,17 @@
     "tags": ["fantasy", "fiction"],
     "status": "want-to-read",
     "description": ""
+  },
+  {
+    "cover": "/assets/images/cover-dungeon-crawler-carl-deluxe.jpg",
+    "coverAlt": "Cover of Dungeon Crawler Carl Deluxe Edition: Carl rides a yellow motorcycle with Princess Donut, in front of a giant explosion cloud and dungeon creatures",
+    "link": "https://www.penguinrandomhouse.com/books/823906/dungeon-crawler-carl-deluxe-edition-by-matt-dinniman/",
+    "title": "Dungeon Crawler Carl Deluxe Edition",
+    "subTitle": "Dungeon Crawler, Book 1",
+    "author": "Matt Dinniman",
+    "type": "book",
+    "tags": ["fantasy", "fiction", "humor"],
+    "status": "want-to-read",
+    "description": "I plan to re-read the original while waiting for the series to conclude. I am very fond of the series because of its entertainment value and themes of perseverance, found family, and taking care of others."
   }
 ]
