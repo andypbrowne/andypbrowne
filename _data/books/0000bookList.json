@@ -350,5 +350,17 @@
       "tags": ["fiction", "philosophy"],
       "status": "read",
       "description": "The 25th anniversary edition is the best to read because of the beautiful cover and the size."
+    },
+    {
+      "cover": "https://covers.openlibrary.org/b/isbn/9780441569571-L.jpg",
+      "coverAlt": "Cover of Neuromancer: cream background, thin gold title lettering, and a dark pixelated portrait of a face",
+      "link": "https://openlibrary.org/books/OL26772744M/Neuromancer",
+      "title": "Neuromancer",
+      "subTitle": "",
+      "author": "William Gibson",
+      "type": "book",
+      "tags": ["sci-fi", "fiction"],
+      "status": "read",
+      "description": "I prefer Snow Crash over this title. Just a little easier to read and more modern."
     }
 ]
