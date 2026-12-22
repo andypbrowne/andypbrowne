@@ -125,6 +125,23 @@ resources:
       - Windows
       - PlayStation
       - Nintendo Switch
+  - title: Dave the Diver
+    image: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg"
+    alt: "Dave the Diver title card, a pixel-art diver in a yellow headlamp beside the game logo"
+    description: Dive for fish during the day, then run the sushi restaurant at night.
+    link: "https://en.wikipedia.org/wiki/Dave_the_Diver"
+    developer: Mintrocket
+    genre: Adventure
+    age: Everyone 10+
+    platforms:
+      - Mac
+      - Windows
+      - PlayStation
+      - Xbox
+      - Nintendo Switch
+      - iPhone
+      - iPad
+      - Android
 ---
 
 <p>At time of writing these are games that my daughter and I play or have played. We only have Apple Arcade and a <a href="https://andypbrowne.com/blog/controller/">PS5 controller</a>, so there are many missing titles that others would be very keen to include.</p>
