@@ -172,6 +172,8 @@ module.exports = function(eleventyConfig) {
 				"itunes.apple.com": "Find on the App Store",
 				"boardgamegeek.com": "Find on BoardGameGeek",
 				"barnesandnoble.com": "Find at Barnes & Noble",
+				"en.wikipedia.org": "Read on Wikipedia",
+				"wikipedia.org": "Read on Wikipedia",
 			};
 			return known[host] || `Visit ${host}`;
 		} catch (e) {
